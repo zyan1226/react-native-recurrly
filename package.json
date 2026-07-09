@@ -5,6 +5,8 @@
   "dependencies": {
     "@expo/ui": "~57.0.4",
     "clsx": "^2.1.1",
+    "dayjs": "^1.11.21",
+    "drizzle-orm": "^0.45.2",
     "expo": "~57.0.4",
     "expo-constants": "~57.0.3",
     "expo-device": "~57.0.0",
@@ -14,6 +16,7 @@
     "expo-linking": "~57.0.2",
     "expo-router": "~57.0.4",
     "expo-splash-screen": "~57.0.2",
+    "expo-sqlite": "~57.0.0",
     "expo-status-bar": "~57.0.0",
     "expo-symbols": "~57.0.0",
     "expo-system-ui": "~57.0.0",
@@ -34,6 +37,8 @@
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.2",
     "@types/react": "~19.2.2",
+    "babel-plugin-inline-import": "^3.0.0",
+    "drizzle-kit": "^0.31.10",
     "postcss": "^8.5.16",
     "prettier-plugin-tailwindcss": "^0.8.0",
     "tailwindcss": "^4.3.2",
