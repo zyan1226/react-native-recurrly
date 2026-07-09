@@ -1,17 +1,13 @@
-import {View} from "react-native";
-import {useRouter} from "expo-router";
-import {useEffect} from "react";
+import { View } from "react-native";
+import { useRouter } from "expo-router";
+import { useEffect } from "react";
 
 export default function Index() {
-    const  router = useRouter();
+  const router = useRouter();
 
-    useEffect(() => {
-        router.replace("/(tabs)/home");
-    }, [router]);
+  useEffect(() => {
+    router.replace("/(tabs)/home");
+  }, [router]);
 
-    return (
-        <View className="bg-background">
-
-        </View>
-    );
+  return <View className="bg-background"></View>;
 }

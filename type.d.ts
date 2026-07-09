@@ -1,4 +1,4 @@
-import type { ImageSourcePropType } from "react-native";
+import type {ImageSourcePropType} from "react-native";
 
 declare global {
     interface AppTab {
@@ -45,7 +45,8 @@ declare global {
     }
 
     interface UpcomingSubscriptionCardProps
-        extends Omit<UpcomingSubscription, "id"> {}
+        extends Omit<UpcomingSubscription, "id"> {
+    }
 
     interface ListHeadingProps {
         title: string;
