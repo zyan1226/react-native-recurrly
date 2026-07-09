@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "QingXi",
-    "slug": "QingXi",
+    "name": "react-native-recurrly",
+    "slug": "react-native-recurrly",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "qingxi",
+    "scheme": "react-native-recurrly",
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/images/Icon.png"
